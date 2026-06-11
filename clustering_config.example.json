@@ -1,0 +1,27 @@
+{
+  "source_table": "main.analytics.customer_features",
+  "n_clusters": 6,
+  "output_catalog": "main",
+  "output_schema": "ml_outputs",
+  "output_table": "customer_clusters",
+  "id_column": "customer_id",
+  "features": [
+    "age",
+    "tenure_months",
+    "region",
+    "plan_type",
+    "avg_monthly_spend"
+  ],
+  "preview_rows": 20,
+  "enable_preview": true,
+  "allow_runtime_feature_selection": false,
+  "runtime_feature_selection_mode": "input",
+  "seed": 42,
+  "max_iter": 50,
+  "enable_evaluations": true,
+  "top_categories_per_feature": 3,
+  "enable_neighbors": true,
+  "neighbors_k": 5,
+  "neighbors_sample_size": 200,
+  "neighbors_bucket_length": 2.0
+}
